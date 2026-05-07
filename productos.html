@@ -1,0 +1,235 @@
+<!--
+  Trabajo Practico con entrega parcial - Comision 26124 - Talento Tech
+  Daniel H. Rey - 07-mayo-2026
+
+  Página de productos de ejemplo de veterinaria on line 
+  los productos esta obttenidos de una veterianaria real
+  el listado de productos estan fijos en la pagina, deberia poderse obtener desde una DB via en backend
+-->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de productos veterinarios para perros y gatos - VetShop Pro. Alimentación, salud, higiene y accesorios.">
+  <title>Productos | VetShop Pro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- HEADER: igual en todas las páginas -->
+  <header>
+    <nav>
+      <a href="index.html" class="logo">
+        <span class="logo-badge">V</span> VetShop Pro
+      </a>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html" class="activo">Productos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <a href="contacto.html" class="btn-nav">Consultar</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- banner interno de la página -->
+    <section class="principal-pequeno">
+      <h1>Nuestro catálogo</h1>
+      <p>Más de 200 productos veterinarios para perros y gatos. Calidad garantizada.</p>
+    </section>
+
+    <!-- SECCIÓN PRINCIPAL DE PRODUCTOS -->
+    <section class="seccion-wrapper fondo-claro">
+      <div class="seccion">
+
+        <!-- GRID DE PRODUCTOS con Flexbox -->
+        <div class="productos-grid">
+
+          <!-- PERROS / ALIMENTACIÓN 
+          Esta parte es fija y deberia reemplazarse en futuro TP final y poder ir a buscar los productos al backend o DB
+          Los iconos y datos de productos obtenidas de copia de veterinaria 
+        -->
+          <article class="producto-card">
+            <div class="producto-img">🦴</div>
+            <div class="producto-body">
+              <p class="producto-categoria">Perros — Alimentación</p>
+              <h2 class="producto-nombre">Royal Canin Adult Maxi 15kg</h2>
+              <p class="producto-descripcion">Fórmula para razas grandes de 15 meses en adelante. Favorece la digestión y la salud articular.</p>
+              <span class="producto-precio">$24.200</span>
+            </div>
+          </article>
+
+          <article class="producto-card">
+            <div class="producto-img">🥩</div>
+            <div class="producto-body">
+              <p class="producto-categoria">Perros — Alimentación</p>
+              <h2 class="producto-nombre">Old Prince Premium Adulto 23kg</h2>
+              <p class="producto-descripcion">Mix de carne y pollo de alta digestibilidad. Cuida la salud oral y el pelaje. Recomendado por veterinarios.</p>
+              <span class="producto-precio">$25.100</span>
+            </div>
+          </article>
+
+          <article class="producto-card">
+            <div class="producto-img">🦷</div>
+            <div class="producto-body">
+              <p class="producto-categoria">Perros — Salud dental</p>
+              <h2 class="producto-nombre">Greenies Dental Treats 36oz</h2>
+              <p class="producto-descripcion">130 unidades en forma de hueso. Previenen placa y sarro. Avalados por la VOHC (Consejo de Salud Oral Veterinaria).</p>
+              <span class="producto-precio">$12.800</span>
+            </div>
+          </article>
+
+          <article class="producto-card">
+            <div class="producto-img">🦺</div>
+            <div class="producto-body">
+              <p class="producto-categoria">Perros — Accesorios</p>
+              <h2 class="producto-nombre">Arnés Antitirones Premium</h2>
+              <p class="producto-descripcion">Anclaje frontal que reduce el tirón. Acolchado, ajustable y con tiras reflectantes para mayor seguridad nocturna.</p>
+              <span class="producto-precio">$33.200</span>
+            </div>
+          </article>
+
+          <article class="producto-card">
+            <div class="producto-img">🫙</div>
+            <div class="producto-body">
+              <p class="producto-categoria">Perros — Suplementos</p>
+              <h2 class="producto-nombre">Omega-3 Zesty Paws 250ml</h2>
+              <p class="producto-descripcion">Aceite de pollock y salmón de Alaska. Mejora el pelaje, la piel y las articulaciones. Sin saborizantes artificiales.</p>
+              <span class="producto-precio">$22.100</span>
+            </div>
+          </article>
+
+          <article class="producto-card">
+            <div class="producto-img">🧴</div>
+            <div class="producto-body">
+              <p class="producto-categoria">Perros — Higiene</p>
+              <h2 class="producto-nombre">Shampoo Hipoalergénico Dermocalm</h2>
+              <p class="producto-descripcion">Para pieles sensibles o con dermatitis. Sin parabenos, sulfatos ni perfumes. Limpieza suave y nutritiva.</p>
+              <span class="producto-precio">$11.900</span>
+            </div>
+          </article>
+
+          <!-- GATOS / ALIMENTACIÓN 
+          Esta parte es fija y deberia reemplazarse en futuro TP final y poder ir a buscar los productos al backend o DB
+          Los iconos y datos de productos obtenidas de copia de veterinaria 
+        --> 
+            <article class="producto-card">
+            <div class="producto-img">🐟</div>
+            <div class="producto-body">
+              <p class="producto-categoria">Gatos — Alimentación</p>
+              <h2 class="producto-nombre">Purina Pro Plan Gato Adulto 7.5kg</h2>
+              <p class="producto-descripcion">Protección urinaria y piel saludable. 40% de proteína de alta calidad. Para gatos adultos de todas las razas.</p>
+              <span class="producto-precio">$113.800</span>
+            </div>
+          </article>
+
+          <article class="producto-card">
+            <div class="producto-img">🥫</div>
+            <div class="producto-body">
+              <p class="producto-categoria">Gatos — Alimentación húmeda</p>
+              <h2 class="producto-nombre">Fancy Feast Húmedo Variado x24</h2>
+              <p class="producto-descripcion">Paquete de 24 latas. Sabores de pollo, salmón y atún. Sin cereales añadidos. Ideal para gatos exigentes.</p>
+              <span class="producto-precio">$22.400</span>
+            </div>
+          </article>
+
+          <article class="producto-card">
+            <div class="producto-img">🪨</div>
+            <div class="producto-body">
+              <p class="producto-categoria">Gatos — Higiene</p>
+              <h2 class="producto-nombre">Arena Dr. Elsey's Ultra 18kg</h2>
+              <p class="producto-descripcion">Arcilla aglutinante de alta absorción. Hipoalergénica, sin perfumes ni proteínas vegetales. Control de olores superior.</p>
+              <span class="producto-precio">$23.500</span>
+            </div>
+          </article>
+
+          <article class="producto-card">
+            <div class="producto-img">🦠</div>
+            <div class="producto-body">
+              <p class="producto-categoria">Gatos — Salud digestiva</p>
+              <h2 class="producto-nombre">FortiFlora Probiótico Felino x30</h2>
+              <p class="producto-descripcion">Suplemento probiótico de Purina. Caja de 30 sobres. Mejora la salud intestinal y el sistema inmune del gato.</p>
+              <span class="producto-precio">$33.300</span>
+            </div>
+          </article>
+
+
+          <!-- COMPARTIDOS / SALUD 
+          Esta parte es fija y deberia reemplazarse en futuro TP final y poder ir a buscar los productos al backend o DB
+          Los iconos y datos de productos obtenidas de copia de veterinaria 
+        --> 
+            <article class="producto-card">
+            <div class="producto-img">💊 OFERTA</div>
+            <div class="producto-body">
+              <p class="producto-categoria">Perros y Gatos — Antiparasitario</p>
+              <h2 class="producto-nombre">Seresto Collar Antipulgas y Antigarrapatas</h2>
+              <p class="producto-descripcion">Protección continua de hasta 8 meses. Libera el principio activo de forma progresiva sin dañar la piel.</p>
+              <span class="producto-precio">$16.500</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN CTA: Redirige al contacto -->
+    <section style="background-color: var(--verde-fondo); padding: 52px 28px; text-align: center;">
+      <h2 style="font-family: var(--fuente-titulo); font-size: 1.7rem; color: var(--texto-oscuro); margin-bottom: 12px;">
+        ¿No encontrás lo que buscás?
+      </h2>
+      <p style="color: var(--texto-gris); margin-bottom: 28px;">
+        Escribinos y buscamos el producto que necesitás para tu mascota.
+      </p>
+      <a href="contacto.html" class="btn-primario">Hacer una consulta</a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <span class="logo-badge">V</span> VetShop Pro
+          </div>
+          <p class="footer-desc">
+            Tu veterinaria online de confianza. Productos de calidad para el bienestar de tus perros y gatos.
+          </p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-titulo-col">Navegación</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-titulo-col">Contacto</h3>
+          <ul class="footer-links">
+            <li>📧 ingdhr@gmail.com</li>
+            <li>📍 Buenos Aires, Argentina</li>
+            <li>🕘 Lun - Vie: 9 a 18hs</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Daniel H. Rey</span>
+        <span>TP1-Comision 26124-Talento Tech</span>
+      </div>
+    </div>
+  </footer>
+
+
+</body>
+</html>

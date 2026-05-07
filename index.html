@@ -1,0 +1,317 @@
+<!--
+  Trabajo Practico con entrega parcial - Comision 26124 - Talento Tech
+  Daniel H. Rey - 07-mayo-2026
+
+  Página de inicio de ejemplo de veterinaria on line
+  a la fecha solo esta la parte del Frontend, queda para futuro TP final (si asi lo requiere) 
+  el poder terminar con el backend en JS y acceso a DB
+-->
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VetShop Pro - Productos veterinarios de calidad para perros y gatos. Alimentación, salud, higiene y accesorios.">
+  <title>VetShop Pro | Inicio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- 
+  =====================================================
+  HEADER: contiene logo y la lista de navegación
+  ===================================================== 
+  -->
+  <header>
+    <nav>
+      <!-- Logo -->
+      <a href="index.html" class="logo">
+        <span class="logo-badge">V</span> VetShop Pro
+      </a>
+
+      <!-- Lista desordenada con los enlaces de navegación -->
+      <ul>
+        <li><a href="index.html" class="activo">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+
+      <!-- Botón de acción en el nav -->
+      <a href="productos.html" class="btn-nav">Ver catálogo</a>
+    </nav>
+  </header>
+
+  <!-- 
+  =====================================================
+  MAIN: contenido principal de la página
+  ===================================================== 
+  -->
+  <main>
+
+    <!-- presentación del negocio -->
+    <!-- El fondo usa background-image con degradado (linear-gradient) -->
+
+    <section class="principal">
+      <div class="principal-inner">
+        <div class="principal-texto">
+          <span class="principal-badge">🌿 Veterinaria de confianza</span>
+          <h1>Naturaleza y cuidado<br>para tu mascota</h1>
+          <p>
+            Productos veterinarios seleccionados por especialistas.
+            Marcas líderes para el bienestar de tus perros y gatos.
+          </p>
+          <div class="principal-btns">
+            <a href="productos.html" class="btn-primario">Explorar catálogo</a>
+            <a href="contacto.html" class="btn-secundario">Contactarnos</a>
+          </div>
+        </div>
+        <!-- Imagen decorativa del principal  -->
+        <div class="principal-imagen" aria-hidden="true">🐕</div>
+      </div>
+    </section>
+
+    <!-- datos clave del negocio -->
+    <!-- esto luego deberia ir a buscarlo al backend - lo preveo para trabajo final  -->
+
+    <section class="stats-bar">
+      <div class="stats-bar-inner">
+        <div class="stat-item">
+          <span class="stat-numero">200+</span>
+          <span class="stat-label">Productos disponibles</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-numero">12</span>
+          <span class="stat-label">Marcas líderes</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-numero">4.9 ★</span>
+          <span class="stat-label">Calificación promedio</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-numero">24hs</span>
+          <span class="stat-label">Envío express</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN PRODUCTOS DESTACADOS -->
+    <!-- Las cards están organizadas con Flexbox -->
+
+    <section class="seccion-wrapper fondo-claro">
+      <div class="seccion">
+        <span class="badge-seccion">Productos destacados</span>
+        <h2 class="seccion-titulo">Lo más vendido</h2>
+        <p class="seccion-subtitulo">Una selección de los productos preferidos por nuestros clientes.</p>
+
+        <!-- Contenedor Flexbox de las cards -->
+        <!-- iconos y datos de productos obtenisdos de la veterinaria de Inu --> 
+        <!-- si el TP final se puede hacer sobre este trabajo habria que ir a buscar datos a la DB --> 
+
+        <div class="productos-grid">
+
+          <article class="producto-card">
+            <div class="producto-img">🦴</div>
+            <div class="producto-body">
+              <p class="producto-categoria">Perros — Alimentación</p>
+              <h3 class="producto-nombre">Royal Canin Adult Maxi 15kg</h3>
+              <p class="producto-descripcion">Alimento balanceado para perros adultos de razas grandes. Fórmula recomendada por veterinarios.</p>
+              <span class="producto-precio">$14.200</span>
+            </div>
+          </article>
+
+          <article class="producto-card">
+            <div class="producto-img">🐟</div>
+            <div class="producto-body">
+              <p class="producto-categoria">Gatos — Alimentación</p>
+              <h3 class="producto-nombre">Purina Pro Plan Gato 7.5kg</h3>
+              <p class="producto-descripcion">Alimento premium para gatos adultos. Protege la salud urinaria y el pelaje.</p>
+              <span class="producto-precio">$23.800</span>
+            </div>
+          </article>
+
+          <article class="producto-card">
+            <div class="producto-img">💊</div>
+            <div class="producto-body">
+              <p class="producto-categoria">Perros y Gatos — Salud</p>
+              <h3 class="producto-nombre">Seresto Collar Antiparasitario</h3>
+              <p class="producto-descripcion">Protección contra pulgas y garrapatas por hasta 8 meses. Acción continua y suave.</p>
+              <span class="producto-precio">$16.500</span>
+            </div>
+          </article>
+
+          <article class="producto-card">
+            <div class="producto-img">🧴</div>
+            <div class="producto-body">
+              <p class="producto-categoria">Perros — Higiene</p>
+              <h3 class="producto-nombre">Shampoo Hipoalergénico Dermocalm</h3>
+              <p class="producto-descripcion">Fórmula suave para pieles sensibles. Sin parabenos ni sulfatos. Apto para uso frecuente.</p>
+              <span class="producto-precio">$31.900</span>
+            </div>
+          </article>
+
+        </div>
+        
+        <div style="text-align: center; margin-top: 40px;">
+          <a href="productos.html" class="btn-primario">Ver todos los productos</a>
+          <!-- no quedó definido aun -->
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEÑAS -->
+    <!-- Organizada con CSS Grid -->
+
+    <section class="seccion-wrapper fondo-verde">
+      <div class="seccion">
+        <span class="badge-seccion">Reseñas</span>
+        <h2 class="seccion-titulo">Lo que dicen nuestros clientes</h2>
+        <p class="seccion-subtitulo">Más de 'contador' clientes ya confían en nosotros.</p>
+
+        <!-- trate de hacer un grid de 3 columnas en escritorio, 2 en tablet, 1 en móvil -->
+        <!-- queda probar con cada dispositivo a ver si funca --> 
+
+        <div class="resenas-grid">
+
+          <div class="resena-card">
+            <div class="resena-estrellas">★★★★★</div>
+            <p class="resena-texto">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusantium veritatis facilis soluta esse fugit dicta corporis voluptas explicabo perferendis aspernatur repellendus quam, distinctio cum laudantium nulla nemo, nihil consequuntur tenetur?</p>
+            <span class="resena-autor">Ana Rodríguez</span>
+            <span class="resena-mascota"> · Dueña de Labrador</span>
+          </div>
+
+          <div class="resena-card">
+            <div class="resena-estrellas">★★★★★</div>
+            <p class="resena-texto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus repellendus facere exercitationem doloribus iste ex vero, quidem consequuntur odit qui aut ipsum molestias quia rem modi, facilis labore recusandae placeat.</p>
+            <span class="resena-autor">Carlos Méndez</span>
+            <span class="resena-mascota"> · Dueño de dos gatos</span>
+          </div>
+
+          <div class="resena-card">
+            <div class="resena-estrellas">★★★★☆</div>
+            <p class="resena-texto">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Alias esse beatae neque, quibusdam at consequuntur laudantium aspernatur voluptas expedita eveniet quae incidunt perferendis, eos, mollitia soluta accusamus placeat culpa cum?</p>
+            <span class="resena-autor">Sofía Keller</span>
+            <span class="resena-mascota"> · Dueña de Beagle</span>
+          </div>
+
+          <div class="resena-card">
+            <div class="resena-estrellas">★★★★★</div>
+            <p class="resena-texto">Lorem20</p>
+            <span class="resena-autor">Laura Pereyra</span>
+            <span class="resena-mascota"> · Dueña de Shiba Inu</span>
+          </div>
+
+          <div class="resena-card">
+            <div class="resena-estrellas">★★★★★</div>
+            <p class="resena-texto">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deserunt veritatis vero totam vitae ipsa, nihil quae voluptatem quibusdam earum accusantium praesentium iusto! Tempore doloremque explicabo debitis et adipisci. Sint, ex.</p>
+            <span class="resena-autor">Martina González</span>
+            <span class="resena-mascota"> · Dueña de Golden Retriever</span>
+          </div>
+
+          <div class="resena-card">
+            <div class="resena-estrellas">★★★★☆</div>
+            <p class="resena-texto">Lorem25</p>
+            <span class="resena-autor">Diego Fuentes</span>
+            <span class="resena-mascota"> · Dueño de gato bebe</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MULTIMEDIA: video integrado con iframe -->
+    <section class="seccion-wrapper fondo-claro">
+      <div class="seccion">
+        <span class="badge-seccion">Bienestar animal</span>
+        <h2 class="seccion-titulo">Cuidá a tu mascota como merece</h2>
+        <p class="seccion-subtitulo">Mirá este video con consejos de veterinarios especializados en nutrición y salud animal.</p>
+
+        <!-- iframe de YouTube con relación de aspecto 16:9 -->
+        <div class="video-wrapper">
+          <!--
+          no funciona llamada a youtube, da error REFUSED, ver si es tema de permisos
+                                                           **************************
+          -->
+          <iframe
+            src="https://youtu.be/FsLifr7nkCU"
+            title="mi hermoso INU"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SECCIÓN CTA FINAL: llamado a la acción -->
+    <section style="background-color: var(--verde-nav); background-image: linear-gradient(135deg, var(--verde-oscuro), var(--verde-primario)); padding: 64px 28px; text-align: center;">
+      <h2 style="font-family: var(--fuente-titulo); font-size: 2rem; font-weight: 700; color: white; margin-bottom: 14px;">
+        ¿Tenés dudas sobre qué producto elegir?
+      </h2>
+      <p style="color: var(--verde-claro); font-size: 1rem; margin-bottom: 32px;">
+        Nuestro equipo te asesora de forma gratuita para encontrar el producto ideal para tu mascota.
+      </p>
+      <a href="contacto.html" class="btn-primario">Consultar ahora</a>
+    </section>
+
+  </main><!-- fin main -->
+
+  <!-- 
+  =====================================================
+  FOOTER: pie de página con info y enlaces
+  ===================================================== 
+  -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+
+        <!-- Columna 1: logo y descripción -->
+        <div>
+          <div class="footer-logo">
+            <span class="logo-badge">V</span> VetShop Pro
+          </div>
+          <p class="footer-desc">
+            Tu veterinaria online de confianza. Productos de calidad para el bienestar de tus perros y gatos, con respaldo científico y atención personalizada.
+          </p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+
+        <!-- Columna 2: navegación rápida -->
+        <div>
+          <h3 class="footer-titulo-col">Navegación</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: contacto rápido -->
+        <div>
+          <h3 class="footer-titulo-col">Contacto</h3>
+          <ul class="footer-links">
+            <li>📧 ingdhr@gmail.com</li>
+            <li>📍 Buenos Aires, Argentina</li>
+            <li>🕘 Lun - Vie: 9 a 18hs</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Línea inferior del footer -->
+      <div class="footer-bottom">
+        <span>Daniel H. Rey</span>
+        <span>TP1-Comision 26124-Talento Tech</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

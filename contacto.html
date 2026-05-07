@@ -1,0 +1,345 @@
+<!--
+  Trabajo Practico con entrega parcial - Comision 26124 - Talento Tech
+  Daniel H. Rey - 07-mayo-2026
+
+  Página contacto del TP de ejemplo de veterinaria on line 
+  
+  El envio de mail lo pregubte y copie desde ChatGPT, no me queda claro si funcioan correctamente
+  
+-->
+  
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contactá a VetShop Pro para consultas sobre productos veterinarios para mascotas.">
+  <title>Contacto | VetShop Pro</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /*
+      Estilos específicos de esta página.
+      Lo que se usa solo acá no se si tiene sentido ponerlo en styles.css
+    */
+
+    /* Mapa responsivo: misma técnica que el video (padding-bottom 16:9) */
+    .mapa-wrapper {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 14px;
+      border: 1px solid var(--verde-claro);
+      margin-top: 36px;
+    }
+
+    .mapa-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* Mensaje de éxito que se muestra al enviar el form */
+    .form-exito {
+      display: none;
+      background: var(--verde-fondo);
+      border: 1px solid var(--verde-acento);
+      border-radius: 10px;
+      padding: 24px;
+      text-align: center;
+      color: var(--verde-primario);
+      font-family: var(--fuente-titulo);
+      font-size: 1.05rem;
+    }
+
+    /* Separador visual entre las dos columnas en tablet/mobile */
+    @media (max-width: 900px) {
+      .info-bloque {
+        border-bottom: 1px solid var(--verde-claro);
+        padding-bottom: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <a href="index.html" class="logo">
+        <span class="logo-badge">V</span> VetShop Pro
+      </a>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="contacto.html" class="activo">Contacto</a></li>
+      </ul>
+      <a href="productos.html" class="btn-nav">Ver catálogo</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- principal PEQUEÑO -->
+    <section class="principal-pequeno">
+      <h1>Contactanos</h1>
+      <p>Estamos para ayudarte a elegir el mejor producto para tu mascota.</p>
+    </section>
+
+    <!-- CONTACTO: dos columnas con CSS Grid -->
+    <!-- En tablet y celular, pasa a columna única -->
+    <!-- Probar a ver si funciona correctamente -->
+
+    <section class="seccion-wrapper fondo-claro">
+      <div class="seccion">
+        <div class="contacto-grid">
+
+          <!-- Columna izquierda: datos de contacto y mapa -->
+          <div class="info-bloque">
+            <span class="badge-seccion">Información</span>
+            <h2 class="seccion-titulo">¿Cómo encontrarnos?</h2>
+            <p class="seccion-subtitulo">Respondemos consultas de lunes a viernes en el día.</p>
+
+            <!-- Items de información de contacto -->
+            <div class="info-item">
+              <span class="info-icono">📧</span>
+              <div class="info-texto">
+                <strong>Email</strong>
+                <span>ingdhr@gmail.com</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icono">📍</span>
+              <div class="info-texto">
+                <strong>Ubicación</strong>
+                <span>Buenos Aires, Argentina</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icono">🕘</span>
+              <div class="info-texto">
+                <strong>Horario de atención</strong>
+                <span>Lunes a Viernes de 9:00 a 18:00hs</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icono">💬</span>
+              <div class="info-texto">
+                <strong>WhatsApp</strong>
+                <span>+54 11 0000-0000 (solo consultas)</span>
+              </div>
+            </div>
+
+            <!-- Mapa de Google Maps integrado como iframe -->
+            <!-- Reemplazar el src con dirección real en Google Maps -->
+
+            <div class="mapa-wrapper">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d208652.68697854745!2d-58.70466254462887!3d-34.61315163688669!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcca3b4ef90cbd%3A0xa0b3812d12363a74!2sBuenos%20Aires%2C%20CABA!5e0!3m2!1ses!2sar!4v1710000000000"
+                title="Ubicación VetShop Pro - Buenos Aires"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Columna derecha: formulario de contacto -->
+          <div>
+            <span class="badge-seccion">Formulario</span>
+            <h2 class="seccion-titulo">Envianos tu consulta</h2>
+            <p class="seccion-subtitulo">Completá el formulario y te respondemos en menos de 24 horas.</p>
+
+            <!--
+              FORMULARIO CON FORMSPREE
+              
+              esto lo pregunté a ChatGPT pq no me quedaba claro como debia hacerse, mi primer intente fue fallido
+
+              Pasos para activarlo:
+              1. Entrá a https://formspree.io y creá una cuenta con ingdhr@gmail.com
+              2. Creá un nuevo form y copiá el ID (algo como "xpwzvoqr")
+              3. Reemplazá YOUR_FORM_ID en el action de abajo
+              4. La primera vez que envíes, Formspree te pedirá confirmar el email
+            -->
+            <form
+              id="formulario-contacto"
+              action="https://formspree.io/f/YOUR_FORM_ID"
+              method="POST"
+              onsubmit="mostrarExito(event)"
+            >
+
+              <!-- Campo: Nombre completo -->
+              <div class="form-group">
+                <label for="nombre">Nombre completo *</label>
+                <input
+                  type="text"
+                  id="nombre"
+                  name="nombre"
+                  placeholder="Ej: María González"
+                  required
+                  autocomplete="name"
+                >
+              </div>
+
+              <!-- Campo: Email -->
+              <div class="form-group">
+                <label for="email">Correo electrónico *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Ej: maria@email.com"
+                  required
+                  autocomplete="email"
+                >
+              </div>
+
+              <!-- Campo: Tipo de mascota (con opciones) -->
+              <div class="form-group">
+                <label for="mascota">¿Tenés perro o gato?</label>
+                <select id="mascota" name="mascota">
+                  <option value="">Seleccioná una opción</option>
+                  <option value="perro">Perro</option>
+                  <option value="gato">Gato</option>
+                  <option value="ambos">Ambos</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </div>
+
+              <!-- Campo: Mensaje -->
+              <div class="form-group">
+                <label for="mensaje">Mensaje *</label>
+                <textarea
+                  id="mensaje"
+                  name="mensaje"
+                  placeholder="Contanos en qué podemos ayudarte. ¿Qué producto buscás? ¿Tenés alguna duda?"
+                  required
+                ></textarea>
+              </div>
+
+              <!-- Botón de envío -->
+              <button type="submit" class="btn-primario form-submit">
+                Enviar consulta →
+              </button>
+
+            </form>
+
+            <!-- Mensaje que aparece después de enviar -->
+            <div class="form-exito" id="mensaje-exito">
+              ✅ ¡Gracias por tu mensaje! Te respondemos en menos de 24 horas a tu email.
+            </div>
+
+          </div><!-- fin columna del form -->
+
+        </div>
+        <!-- revisar todo el div  - no me quedó claro del todo la parte del envio-->
+        <!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!-->
+      </div>
+    </section>
+
+    <!-- SECCIÓN FAQ: preguntas frecuentes -->
+    <section class="seccion-wrapper fondo-verde">
+      <div class="seccion">
+        <span class="badge-seccion">Preguntas frecuentes</span>
+        <h2 class="seccion-titulo">Dudas comunes</h2>
+        <p class="seccion-subtitulo">Las consultas que más nos hacen los clientes.</p>
+
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
+
+          <div style="background: var(--blanco); padding: 22px; border-radius: 10px; border-left: 4px solid var(--verde-primario);">
+            <h3 style="font-family: var(--fuente-titulo); font-size: 0.95rem; color: var(--texto-oscuro); margin-bottom: 8px;">¿Los productos son originales?</h3>
+            <p style="font-size: 0.88rem; color: var(--texto-gris);">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          </div>
+
+          <div style="background: var(--blanco); padding: 22px; border-radius: 10px; border-left: 4px solid var(--verde-primario);">
+            <h3 style="font-family: var(--fuente-titulo); font-size: 0.95rem; color: var(--texto-oscuro); margin-bottom: 8px;">¿Hacen envíos a todo el país?</h3>
+            <p style="font-size: 0.88rem; color: var(--texto-gris);">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          </div>
+
+          <div style="background: var(--blanco); padding: 22px; border-radius: 10px; border-left: 4px solid var(--verde-primario);">
+            <h3 style="font-family: var(--fuente-titulo); font-size: 0.95rem; color: var(--texto-oscuro); margin-bottom: 8px;">¿Pueden asesorarme sobre qué producto usar?</h3>
+            <p style="font-size: 0.88rem; color: var(--texto-gris);">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          </div>
+
+          <div style="background: var(--blanco); padding: 22px; border-radius: 10px; border-left: 4px solid var(--verde-primario);">
+            <h3 style="font-family: var(--fuente-titulo); font-size: 0.95rem; color: var(--texto-oscuro); margin-bottom: 8px;">¿Qué pasa si el producto no le sienta bien a mi mascota?</h3>
+            <p style="font-size: 0.88rem; color: var(--texto-gris);">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Earum dolore ut eum! Tempore illo rem veritatis voluptas perferendis nihil delectus odio harum placeat doloremque, quae ab earum deleniti enim voluptates.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <span class="logo-badge">V</span> VetShop Pro
+          </div>
+          <p class="footer-desc">
+            Tu veterinaria online de confianza. Productos de calidad para el bienestar de tus perros y gatos.
+          </p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-titulo-col">Navegación</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-titulo-col">Contacto</h3>
+          <ul class="footer-links">
+            <li>📧 ingdhr@gmail.com</li>
+            <li>📍 Buenos Aires, Argentina</li>
+            <li>🕘 Lun - Vie: 9 a 18hs</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 VetShop Pro. Todos los derechos reservados.</span>
+        <span>🌿 Hecho con cariño para las mascotas</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================
+       JAVASCRIPT: muestra confirmación al enviar el form
+       En producción, Formspree también redirige a una
+       página de agradecimiento por defecto.
+       ===================================================== -->
+  <script>
+    function mostrarExito(evento) {
+      // Solo mostrar el mensaje de éxito si el form tiene el ID real de Formspree.
+      // Si el action todavía tiene YOUR_FORM_ID, lo avisamos en consola.
+      var action = document.getElementById('formulario-contacto').action;
+      if (action.includes('YOUR_FORM_ID')) {
+        console.warn('VetShop: Reemplazá YOUR_FORM_ID con el ID real de Formspree.');
+      }
+
+      // Oculto el form y muestro el mensaje de éxito
+      evento.preventDefault();
+      document.getElementById('formulario-contacto').style.display = 'none';
+      document.getElementById('mensaje-exito').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
